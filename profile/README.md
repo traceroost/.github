@@ -9,7 +9,7 @@
 inside each run of Claude Code, Codex, GitHub Copilot, OpenCode and Cursor CLI — on your own
 machine. Nothing is uploaded unless you link it to TraceRoost Cloud.
 
-![TraceRoost dashboard showing traces, live run monitoring and agent analytics](https://static.traceroost.com/demo.a83a52c7ce2b.gif)
+![TraceRoost dashboard showing traces, live run monitoring and agent analytics](https://static.traceroost.com/demo.6e5c33221548.gif)
 
 ## What it does
 
